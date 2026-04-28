@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Backlog Mispricing — GOOGL Investment Thesis</title>
+  <meta name="description" content="Long Alphabet. The market is pricing the $185B FY2026 capex shock without crediting the $240B Cloud backlog growing 100%+ YoY. Published ahead of Q1 2026 earnings (Apr 29)." />
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-label="GOOGL thesis">
+        <rect width="28" height="28" rx="6" fill="#4285F4"/>
+        <path d="M7 8h14M7 14h9M7 20h12" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="nav-brand">GOOGL <span class="nav-badge">LONG</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#summary">Thesis</a>
+      <a href="#capex">Capex vs Backlog</a>
+      <a href="#dcf">DCF</a>
+      <a href="#comps">Comps</a>
+      <a href="#catalysts">Catalysts</a>
+      <a href="#risks">Risks</a>
+      <a href="#recommendation" class="nav-cta">View Trade →</a>
+    </div>
+    <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-eyebrow">
+      <span class="tag tag-red">LONG EQUITY</span>
+      <span class="tag tag-muted">MEGA-CAP TECH</span>
+      <span class="tag tag-muted">APRIL 2026</span>
+    </div>
+
+    <div class="hero-ticker-row">
+      <span class="hero-ticker">NASDAQ: GOOGL</span>
+      <div class="hero-price-pill">
+        <span class="hero-price-current">$351.78</span>
+        <span class="hero-price-arrow">→</span>
+        <span class="hero-price-target">$382.00</span>
+        <span class="hero-price-upside">+8.6%</span>
+      </div>
+    </div>
+
+    <h1 class="hero-title">The Backlog<br/><em>Mispricing</em></h1>
+    <p class="hero-subtitle">Why the $185B FY2026 Capex Shock Misses the $240B Backlog Growing 100%+ YoY</p>
+    <p class="hero-thesis-line">Search reaccelerated through the heart of the AI competition cycle (12% → 17% growth in 2025). Cloud booking $240B in committed revenue at 48% growth. The market priced the spend; it has not yet priced the receipts.</p>
+
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-value">+18%</div>
+        <div class="kpi-label">Q4 2025 Revenue Growth</div>
+        <div class="kpi-delta kpi-delta-good">$113.8B · record quarter</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">+48%</div>
+        <div class="kpi-label">Cloud Growth</div>
+        <div class="kpi-delta kpi-delta-good">$17.7B Q4 · 30% margin</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">$240B</div>
+        <div class="kpi-label">Cloud Backlog</div>
+        <div class="kpi-delta kpi-delta-good">+100% YoY · +55% QoQ</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">$73.3B</div>
+        <div class="kpi-label">FY2025 FCF</div>
+        <div class="kpi-delta kpi-delta-neutral">FY26 compresses on capex</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">$126B</div>
+        <div class="kpi-label">Waymo Valuation</div>
+        <div class="kpi-delta kpi-delta-good">Feb 2026 · ~$10/sh optionality</div>
+      </div>
+    </div>
+
+    <a href="#capex" class="hero-cta">See the Capex Math <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     EXECUTIVE SUMMARY
+════════════════════════════════════════════════ -->
+<section class="section exec-summary" id="summary">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">The Thesis</span>
+      <h2>Variant Perception in Four Points</h2>
+    </div>
+    <div class="exec-bullets">
+      <div class="exec-bullet">
+        <div class="bullet-number">01</div>
+        <div class="bullet-content">
+          <h3>Search Did Not Cannibalize — It Reaccelerated</h3>
+          <p>Search & Other revenue growth went from 12% (Q1 2025) → 12% → 15% → <strong>17% in Q4 2025</strong> — the strongest growth trajectory in years, through the heart of the ChatGPT/Claude/Perplexity competition cycle. AI Overviews now serve <strong>2 billion monthly users</strong>, trigger on ~48% of tracked queries (up from 31% Feb 2025), and are <strong>driving +10% query growth</strong> where they appear. Gemini went from 5.4% → 18.2% AI chatbot share while ChatGPT fell from 87% → 68%. The cannibalization thesis lost.</p>
+        </div>
+      </div>
+      <div class="exec-bullet">
+        <div class="bullet-number">02</div>
+        <div class="bullet-content">
+          <h3>The Cloud Backlog Is the Receipt for the Capex</h3>
+          <p>Google Cloud Q4 2025: revenue $17.7B (+48%), operating income $5.3B (~30% margin, more than doubled YoY), <strong>backlog $240B doubled YoY and +55% sequentially</strong> — over three years of contracted revenue. Billion-dollar deals in 2025 alone exceeded the prior three years combined. Customers consuming 30% above committed levels. The Wells Fargo PT raise to $397 specifically cited $2.5B incremental TPU revenue from Anthropic at ~85% margin.</p>
+        </div>
+      </div>
+      <div class="exec-bullet">
+        <div class="bullet-number">03</div>
+        <div class="bullet-content">
+          <h3>The Capex Shock Is Why You Get to Buy Here</h3>
+          <p>FY2026 capex guide of <strong>$175–185B</strong> (vs. ~$91B FY2025) drove the stock down 20% from its February high. The market is pricing the <em>spend</em> but not the <em>receipts</em> — Pichai noted that even $185B "still won't be enough" given supply constraints. FCF will compress materially in 2026 then normalize as capex/revenue ratio rebases through 2027–2030. The model below assumes that compression and still produces upside.</p>
+        </div>
+      </div>
+      <div class="exec-bullet">
+        <div class="bullet-number">04</div>
+        <div class="bullet-content">
+          <h3>DOJ Risk Is Manageable; Waymo Is Free Optionality</h3>
+          <p>Sept 2025 remedies ruling: Google <strong>keeps Chrome and Android</strong>; behavioral remedies only. DOJ cross-appeal seeks structural relief but D.C. Circuit decision likely mid-2027 — multi-year timeline. Waymo at <strong>$126B post-money valuation</strong> (Feb 2026 raise) implies ~$10/share optionality that's not in any sell-side base-case model. Bull 12m PT $414 (+17.6%); base $382 (+8.6%); bear $294 (-16.3%) reflecting capex/DOJ tail.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     CAPEX VS BACKLOG (the central tension)
+════════════════════════════════════════════════ -->
+<section class="section why-not-section" id="capex">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">The Central Tension</span>
+      <h2>Capex vs. Backlog</h2>
+      <p class="section-desc">FY2026 capex roughly doubles to $175–185B from $91B. The Street sold off 20% on the spend. But Cloud backlog doubled to $240B at the same time. The question is whether the receipts are real.</p>
+    </div>
+
+    <div class="versus-grid">
+      <div class="versus-card versus-card-crwd">
+        <div class="versus-ticker">CAPEX</div>
+        <div class="versus-name">The Bear's Concern</div>
+        <div class="versus-metrics">
+          <div class="versus-metric">
+            <span class="versus-metric-label">FY2025 Capex</span>
+            <span class="versus-metric-value versus-bad">$91B</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">FY2026 Capex Guide</span>
+            <span class="versus-metric-value versus-bad">$175–185B</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">Capex / FY25 Revenue</span>
+            <span class="versus-metric-value versus-bad">~46%</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">FY2025 FCF</span>
+            <span class="versus-metric-value versus-neutral">$73B</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">FY2026 FCF (implied)</span>
+            <span class="versus-metric-value versus-bad">Compresses sharply</span>
+          </div>
+        </div>
+        <div class="versus-verdict versus-verdict-crwd">
+          Capex roughly 2× FY25, blowing past the $120B Street had penciled in. FCF margin compresses; reinvestment risk is real if Cloud demand softens.
+        </div>
+      </div>
+
+      <div class="versus-divider">
+        <div class="versus-vs">VS</div>
+      </div>
+
+      <div class="versus-card versus-card-googl">
+        <div class="versus-ticker versus-ticker-googl">BACKLOG</div>
+        <div class="versus-name">The Receipt the Market Misses</div>
+        <div class="versus-metrics">
+          <div class="versus-metric">
+            <span class="versus-metric-label">Cloud Backlog (Q4 2025)</span>
+            <span class="versus-metric-value versus-good">$240B</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">Backlog YoY Growth</span>
+            <span class="versus-metric-value versus-good">+100%</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">Backlog QoQ Growth</span>
+            <span class="versus-metric-value versus-good">+55%</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">Cloud Revenue Growth</span>
+            <span class="versus-metric-value versus-good">+48%</span>
+          </div>
+          <div class="versus-metric">
+            <span class="versus-metric-label">Cloud Operating Margin</span>
+            <span class="versus-metric-value versus-good">~30% (doubled YoY)</span>
+          </div>
+        </div>
+        <div class="versus-verdict versus-verdict-googl">
+          Customers consuming 30% above commitments. Billion-dollar deals in 2025 alone exceeded the prior three years combined. Pichai: even $185B "still won't be enough."
+        </div>
+      </div>
+    </div>
+
+    <div class="vs-summary">
+      The bear is right that <em>FY2026 will be a brutal FCF year</em>. The bull is right that <em>$240B in contracted Cloud revenue at 30% margin justifies the spend</em>. The model below assumes near-term margin compression with normalization by FY2028–FY2030 — and still produces $382 base / $414 bull. The receipts are real; the question is timing.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     INTERACTIVE FCF DCF
+════════════════════════════════════════════════ -->
+<section class="section dcf-section" id="dcf">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Valuation</span>
+      <h2>5-Year FCF DCF</h2>
+      <p class="section-desc">7.5% WACC · Scenario-dependent terminal FCF multiple · 10.4B diluted shares · ~$100B net cash (estimated; verify against latest 10-Q) · Base year FY2025: $402.84B revenue, $73.3B FCF (18.2% margin) · 12-month target = current + 40% of (intrinsic − current), standard partial-convergence convention</p>
+    </div>
+
+    <div class="dcf-methodology">
+      <p><strong>Methodology:</strong> Standard FCF DCF — Google's clean cash flow profile (high operating margins, predictable capex cycle, low working capital intensity) makes it the textbook DCF candidate. Project FY2026–FY2030 FCF by applying scenario revenue CAGR and FCF margin progression to a base year FY2025 starting point, with explicit modeling of the FY2026 capex shock (BASE_FCF_M = 16% reflects the projected trough margin, not the FY2025 actual 18.2%). Discount at 7.5% WACC. Add terminal value (Year 5 FCF × scenario terminal multiple), present-valued. Add net cash. Divide by diluted shares for per-share intrinsic. 12-month target uses 40% partial convergence — appropriate for a mega-cap where multiple expansion happens incrementally over multiple quarters.</p>
+    </div>
+
+    <!-- Scenario Toggles -->
+    <div class="scenario-toggles" role="tablist" aria-label="DCF Scenarios">
+      <button class="scenario-btn scenario-btn--bull" role="tab" data-scenario="bull" aria-selected="false" aria-controls="scenario-panel">
+        <span class="scenario-icon">▲</span> Bull
+      </button>
+      <button class="scenario-btn scenario-btn--base active" role="tab" data-scenario="base" aria-selected="true" aria-controls="scenario-panel">
+        <span class="scenario-icon">●</span> Base
+      </button>
+      <button class="scenario-btn scenario-btn--bear" role="tab" data-scenario="bear" aria-selected="false" aria-controls="scenario-panel">
+        <span class="scenario-icon">▼</span> Bear
+      </button>
+    </div>
+
+    <!-- Scenario Panel -->
+    <div class="scenario-panel" id="scenario-panel" role="tabpanel">
+      <div class="scenario-headline">
+        <span class="scenario-name" id="sc-name">Base Case</span>
+        <span class="scenario-desc-text" id="sc-desc">18% revenue CAGR · FCF margin recovers to 20% · 28× terminal FCF multiple</span>
+      </div>
+
+      <div class="dcf-metrics">
+        <div class="dcf-metric">
+          <div class="dcf-metric-label">Revenue CAGR</div>
+          <div class="dcf-metric-value" id="sc-cagr">18%</div>
+        </div>
+        <div class="dcf-metric">
+          <div class="dcf-metric-label">Yr5 FCF Margin</div>
+          <div class="dcf-metric-value" id="sc-fcf-margin">20%</div>
+        </div>
+        <div class="dcf-metric">
+          <div class="dcf-metric-label">Year 5 Revenue</div>
+          <div class="dcf-metric-value" id="sc-yr5-rev">$921.7B</div>
+        </div>
+        <div class="dcf-metric">
+          <div class="dcf-metric-label">Year 5 FCF</div>
+          <div class="dcf-metric-value" id="sc-yr5-fcf">$184.3B</div>
+        </div>
+        <div class="dcf-metric dcf-metric--highlight">
+          <div class="dcf-metric-label">5-Year Intrinsic</div>
+          <div class="dcf-metric-value" id="sc-intrinsic">$427.70</div>
+          <div class="dcf-metric-sub" id="sc-intrinsic-upside">+21.6% vs. $351.78</div>
+        </div>
+        <div class="dcf-metric dcf-metric--primary">
+          <div class="dcf-metric-label">12-Month Target</div>
+          <div class="dcf-metric-value" id="sc-target">$382.15</div>
+          <div class="dcf-metric-sub" id="sc-target-upside">+8.6% upside</div>
+        </div>
+      </div>
+
+      <!-- Year-by-year mini table -->
+      <div class="dcf-table-wrap">
+        <table class="dcf-table" id="dcf-table">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Revenue</th>
+              <th>FCF Margin</th>
+              <th>FCF</th>
+              <th>PV of FCF</th>
+            </tr>
+          </thead>
+          <tbody id="dcf-tbody">
+            <!-- filled by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Visual price bar -->
+      <div class="price-bar-wrap">
+        <div class="price-bar-label">Price Spectrum</div>
+        <div class="price-bar-track">
+          <div class="price-bar-fill" id="price-bar-fill"></div>
+          <div class="price-bar-marker" id="price-bar-current" style="left:0%">
+            <span class="price-bar-tag">$351.78<br/>Current</span>
+          </div>
+          <div class="price-bar-marker price-bar-marker--target" id="price-bar-target" style="left:50%">
+            <span class="price-bar-tag">12m Target</span>
+          </div>
+          <div class="price-bar-marker price-bar-marker--intrinsic" id="price-bar-intrinsic" style="left:80%">
+            <span class="price-bar-tag">Intrinsic</span>
+          </div>
+        </div>
+        <div class="price-bar-endpoints">
+          <span>$200</span>
+          <span id="price-bar-max-label">$550</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TRADING COMPS
+════════════════════════════════════════════════ -->
+<section class="section comps-section" id="comps">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Relative Valuation</span>
+      <h2>Trading Comps</h2>
+      <p class="section-desc">as of April 27, 2026 · Forward P/E uses FY2026 consensus EPS · Mega-cap tech cohort</p>
+    </div>
+
+    <div class="comps-table-wrap">
+      <table class="comps-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Mkt Cap</th>
+            <th>NTM P/E</th>
+            <th>EV / EBITDA</th>
+            <th>FCF Yield</th>
+            <th>Rev Growth</th>
+            <th>Profile</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="comps-row">
+            <td class="comps-ticker"><span class="ticker-badge">MSFT</span> Microsoft</td>
+            <td>~$3.15T</td>
+            <td>~22.4×</td>
+            <td>~21×</td>
+            <td>~2.5%</td>
+            <td>+17%</td>
+            <td>Cloud + productivity + OpenAI</td>
+          </tr>
+          <tr class="comps-row">
+            <td class="comps-ticker"><span class="ticker-badge">AMZN</span> Amazon</td>
+            <td>~$2.5T</td>
+            <td>~32.1×</td>
+            <td>~17×</td>
+            <td>~2%</td>
+            <td>+11%</td>
+            <td>Retail + AWS + ads</td>
+          </tr>
+          <tr class="comps-row">
+            <td class="comps-ticker"><span class="ticker-badge">META</span> Meta</td>
+            <td>~$1.5T</td>
+            <td>~21×</td>
+            <td>~14×</td>
+            <td>~3.5%</td>
+            <td>+22%</td>
+            <td>Social + Reality Labs</td>
+          </tr>
+          <tr class="comps-row">
+            <td class="comps-ticker"><span class="ticker-badge">AAPL</span> Apple</td>
+            <td>~$3.5T</td>
+            <td>~32.1×</td>
+            <td>~24×</td>
+            <td>~3%</td>
+            <td>+5%</td>
+            <td>Devices + services</td>
+          </tr>
+          <tr class="comps-row">
+            <td class="comps-ticker"><span class="ticker-badge">NVDA</span> NVIDIA</td>
+            <td>~$3.5T</td>
+            <td>~30×</td>
+            <td>~28×</td>
+            <td>~2.5%</td>
+            <td>+50%</td>
+            <td>AI silicon</td>
+          </tr>
+          <tr class="comps-row comps-row-median">
+            <td class="comps-ticker"><em>Mega-Cap Median</em></td>
+            <td>—</td>
+            <td>~28×</td>
+            <td>~21×</td>
+            <td>~2.5%</td>
+            <td>+17%</td>
+            <td>—</td>
+          </tr>
+          <tr class="comps-row comps-row-googl">
+            <td class="comps-ticker"><span class="ticker-badge ticker-badge-googl">GOOGL</span> <strong>Alphabet</strong></td>
+            <td><strong>~$3.65T</strong></td>
+            <td class="googl-highlight"><strong>~23–29×</strong></td>
+            <td class="googl-highlight"><strong>~27×</strong></td>
+            <td class="googl-highlight"><strong>~2.0%</strong></td>
+            <td class="googl-highlight positive"><strong>+18%</strong></td>
+            <td><strong>Search + Cloud + YouTube + Waymo</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="comps-footnote">
+      GOOGL trades roughly in line with the mega-cap cohort despite hosting Cloud's fastest growth (48% vs. AWS ~17–19%, Azure ~37–38%) and the Waymo optionality (which is essentially zero-attributed in the multiple). META at 21× looks cheap on absolute multiple but lacks Cloud or autonomy optionality. The argument is not "GOOGL is screamingly cheap" — it's "you get Cloud at 48% growth, the largest backlog in the industry, Waymo, and Search resilience for in-line peer multiple." Sell-side consensus PT ~$387.50 (median, n=67); range $185–443 reflects the wide dispersion on capex and DOJ outcomes. Multiples illustrative as of April 27, 2026 — verify against Bloomberg/FactSet before any trading decision.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     CATALYST TIMELINE
+════════════════════════════════════════════════ -->
+<section class="section catalyst-section" id="catalysts">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Catalyst Path</span>
+      <h2>Catalyst Timeline</h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item timeline-past">
+        <div class="timeline-dot timeline-dot-past"></div>
+        <div class="timeline-date">Sep 2, 2025</div>
+        <div class="timeline-content">
+          <h3>DOJ Remedies Ruling — Google Keeps Chrome</h3>
+          <p>Judge Mehta's remedies ruling: Google retains Chrome and Android; only behavioral remedies (no exclusive distribution contracts, data-sharing requirements, technical committee oversight). Apple search default deal preserved. The biggest tail risk priced into the stock partially resolved positively.</p>
+          <span class="timeline-tag">REGULATORY ANCHOR</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-past">
+        <div class="timeline-dot timeline-dot-past"></div>
+        <div class="timeline-date">Feb 4, 2026</div>
+        <div class="timeline-content">
+          <h3>Q4 2025 Earnings — Record + $185B Capex Shock</h3>
+          <p>Q4 2025: $113.8B revenue (+18%), $34.5B net income (+30%), Cloud +48%, Cloud backlog $240B (+100% YoY). FY2026 capex guide: <strong>$175–185B</strong> vs. ~$120B Street expectation. Stock fell 7%+ on the print despite record fundamentals — the source of the YTD drawdown.</p>
+          <span class="timeline-tag timeline-tag-red">THE MISPRICING EVENT</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-past">
+        <div class="timeline-dot timeline-dot-past"></div>
+        <div class="timeline-date">Feb 2026</div>
+        <div class="timeline-content">
+          <h3>Waymo $16B Raise at $126B Valuation</h3>
+          <p>Largest AV raise in history; Alphabet contributed ~$13B of the $16B. 250K+ autonomous rides/week across 6 metros; Co-CEO target of 1M trips/week by end of 2026. Revenue ~$355M annualized, +127% YoY. Optionality not in any sell-side base case.</p>
+          <span class="timeline-tag">OPTIONALITY</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-past">
+        <div class="timeline-dot timeline-dot-past"></div>
+        <div class="timeline-date">Mar 26, 2026</div>
+        <div class="timeline-content">
+          <h3>LA Jury Verdict — YouTube/Meta Child-Safety Loss</h3>
+          <p>Stock dropped ~3% on the verdict; combined with the capex overhang, took GOOGL down 20% from the February high. Litigation overhang remains but financial impact is bounded.</p>
+          <span class="timeline-tag">LITIGATION</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-upcoming timeline-item-primary">
+        <div class="timeline-dot timeline-dot-primary"></div>
+        <div class="timeline-date">Apr 29, 2026</div>
+        <div class="timeline-content">
+          <h3>Q1 2026 Earnings — Primary Catalyst Check</h3>
+          <p>Reports after market close. Consensus revenue ~$107B (+19% YoY), EPS $2.63–2.68. Most-watched: <strong>(1) Cloud growth — must hold ≥45%</strong> to validate $240B backlog; <strong>(2) Search growth ≥15%</strong> to extend the AI-resilience trend; <strong>(3) Capex commentary</strong> — does $175–185B FY guide hold or move higher; <strong>(4) Operating margin under capex/depreciation drag</strong>. Options pricing implies ±5.6% post-print move.</p>
+          <span class="timeline-tag timeline-tag-primary">KEY PRINT</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-future">
+        <div class="timeline-dot timeline-dot-future"></div>
+        <div class="timeline-date">2H 2026</div>
+        <div class="timeline-content">
+          <h3>Waymo Scaling to 1M Rides/Week</h3>
+          <p>Co-CEO target. Nashville expansion already announced (sent stock +4% on the day). At 1M rides/week, revenue run-rate likely ≥$1B annualized. Continues to validate the $126B valuation and the ~$10/share optionality.</p>
+          <span class="timeline-tag">AUTONOMY</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-future">
+        <div class="timeline-dot timeline-dot-future"></div>
+        <div class="timeline-date">2027</div>
+        <div class="timeline-content">
+          <h3>FCF Normalization Year</h3>
+          <p>FY2026 capex of $185B is the trough year for FCF margin. As Cloud revenue grows into the capacity (backlog conversion) and the capex/revenue ratio normalizes, FCF margin recovers. The DCF model assumes steady recovery through FY2028–FY2030 toward the 20–22% terminal margin range.</p>
+          <span class="timeline-tag">FUNDAMENTAL</span>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-future">
+        <div class="timeline-dot timeline-dot-future"></div>
+        <div class="timeline-date">Mid-2027</div>
+        <div class="timeline-content">
+          <h3>D.C. Circuit DOJ Appeal Decision</h3>
+          <p>D.C. Circuit oral arguments late 2026 / early 2027; decision likely mid-2027. DOJ + 35 state AGs cross-appeal seeks structural remedies (Chrome divestiture). Either side could appeal to SCOTUS → potentially extends into 2028+. Reversal mandating structural relief could gap stock -10 to -15%; affirmation of behavioral-only remedies removes a multi-year overhang.</p>
+          <span class="timeline-tag">REGULATORY</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     RISK MATRIX
+════════════════════════════════════════════════ -->
+<section class="section risk-section" id="risks">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Risk Assessment</span>
+      <h2>Risk Matrix</h2>
+    </div>
+
+    <div class="risk-grid">
+
+      <div class="risk-card risk-medium-high">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-mh">MEDIUM-HIGH</span>
+        </div>
+        <h3>Capex Inflation Persisting</h3>
+        <p>FY2026 capex of $175–185B is already nearly 2× FY2025. If FY2027 guidance comes in above $185B (Pichai already hinted "still won't be enough"), FCF compression extends — and the DCF model breaks.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> $240B Cloud backlog growing 100% YoY validates the demand. Customers consuming 30% above committed levels. Capacity, not demand, is the gating factor — same dynamic across all hyperscalers (AMZN $200B, MSFT $120B+, META $115–135B FY26 capex).
+        </div>
+      </div>
+
+      <div class="risk-card risk-medium-high">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-mh">MEDIUM-HIGH</span>
+        </div>
+        <h3>D.C. Circuit Reverses Mehta on Chrome</h3>
+        <p>DOJ + 35 state AGs cross-appeal seeks structural remedies. If D.C. Circuit (mid-2027) reverses to require Chrome or Android divestiture, ts2.tech analysis suggests -10 to -15% stock reaction. Multi-year overhang continues.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> Mehta's Sept 2025 ruling deliberately rejected structural remedies. D.C. Circuit historically defers to district court remedies. SCOTUS could extend timeline into 2028+. Time discount further reduces present-value impact.
+        </div>
+      </div>
+
+      <div class="risk-card risk-medium">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-m">MEDIUM</span>
+        </div>
+        <h3>AI Mode / AI Overviews Ad-Real-Estate Compression</h3>
+        <p>AI Mode (100M MAU) and AI Overviews (48% of tracked queries) could dilute ad-load per query. ChatGPT bringing ads in 2026 (OpenAI $25B target) intensifies competition for AI-search ad dollars.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> Search growth has <em>accelerated</em> through 2025 (12% → 17%) — empirical evidence that AI Overviews are accretive, not dilutive. Google processes 16.4B queries/day vs. ChatGPT's 2.5B prompts/day — 6.5× volume moat intact.
+        </div>
+      </div>
+
+      <div class="risk-card risk-medium">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-m">MEDIUM</span>
+        </div>
+        <h3>Cloud Growth Decelerates Below 45%</h3>
+        <p>Cloud at 48% Q4 2025 is the bull case anchor. If Q1 2026 print decelerates below 45% (especially below 42%), the "$240B backlog is real" narrative weakens and the multiple compresses meaningfully.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> Backlog grew 100% YoY and 55% QoQ — meaningful re-acceleration in customer commitment. Anthropic alone cited as $2.5B incremental TPU revenue at ~85% margin. Capacity-constrained means reported growth understates underlying demand.
+        </div>
+      </div>
+
+      <div class="risk-card risk-low-medium">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-lm">LOW-MEDIUM</span>
+        </div>
+        <h3>YouTube Ads Sub-10% Persistent</h3>
+        <p>YouTube ads only +9% in Q4 2025 (TikTok pressure, ad market normalization). Continued single-digit growth would weigh on the Services segment narrative.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> YouTube total revenue (ads + subs) crossed $60B FY2025 — bigger than Netflix. April 2026 Premium price increase ($13.99 → $15.99) plus Premium Lite tier are clear ARPU strategy. Subscription business at ~$20B run-rate growing fast.
+        </div>
+      </div>
+
+      <div class="risk-card risk-low">
+        <div class="risk-header">
+          <span class="risk-severity risk-severity-l">LOW</span>
+        </div>
+        <h3>Macro / Ad-Market Drawdown</h3>
+        <p>Search and YouTube revenue is cyclical. A meaningful US/global recession would compress ad spend and stretch the timeline for FCF normalization.</p>
+        <div class="risk-mitigant">
+          <strong>Mitigant:</strong> Cloud (~17% of revenue) and YouTube subscriptions are non-ad; Search has historically been the most resilient ad category in downturns. Diversified revenue mix limits cyclicality.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     RECOMMENDATION FOOTER CARD
+════════════════════════════════════════════════ -->
+<section class="section recommendation-section" id="recommendation">
+  <div class="container">
+    <div class="rec-card">
+      <div class="rec-badge">RECOMMENDATION</div>
+      <div class="rec-main">
+        <div class="rec-action">LONG GOOGL</div>
+        <div class="rec-target-row">
+          <div class="rec-metric">
+            <div class="rec-metric-val">$382.15</div>
+            <div class="rec-metric-label">12-Month Target</div>
+          </div>
+          <div class="rec-divider-v"></div>
+          <div class="rec-metric">
+            <div class="rec-metric-val rec-upside">+8.6%</div>
+            <div class="rec-metric-label">Upside</div>
+          </div>
+          <div class="rec-divider-v"></div>
+          <div class="rec-metric">
+            <div class="rec-metric-val">$413.65</div>
+            <div class="rec-metric-label">Bull Case 12m</div>
+          </div>
+          <div class="rec-divider-v"></div>
+          <div class="rec-metric">
+            <div class="rec-metric-val rec-bear">$294.34</div>
+            <div class="rec-metric-label">Bear Case 12m</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rec-catalyst-check">
+        <div class="rec-check-header">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+          Primary Catalyst Check — Q1 2026 Earnings (April 29, 2026, after market close)
+        </div>
+        <p>Confirm Cloud growth ≥45% (validates $240B backlog), Search growth ≥15% (extends AI-resilience trend), capex guide unchanged at $175–185B (no further raise), and operating margin holding ≥30% despite depreciation drag. A clean print is the fastest path to the multiple re-rating; capex guide raised further or Cloud below 45% would warrant reassessment.</p>
+      </div>
+
+      <div class="rec-methodology">
+        12-month target = current price + 40% × (5-year intrinsic − current price) — standard mega-cap convergence convention. Honest framing: this is not asymmetric to the upside in the way SoFi or FTNT are. GOOGL at all-time highs with the capex shock and DOJ tail risk earns a real bear case (-16%). The thesis is that Cloud backlog conversion + Search resilience + Waymo optionality outweigh the bear case in expected value, not that the upside is dramatically larger than the downside. Position sizing should reflect that. WACC: 7.5% · Terminal Multiple (base): 28× · Diluted Shares: ~10.4B · Net Cash: ~$100B (estimated).
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE FOOTER
+════════════════════════════════════════════════ -->
+<footer class="page-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong> This analysis is produced for informational purposes only and does not constitute investment advice or an offer to buy or sell any security. The author may hold positions in securities mentioned. Financial data sourced from Alphabet Q4 2025 earnings release and 10-K, public market data as of April 27, 2026, and aggregator sources where flagged in footnotes. Comp multiples are illustrative and should be verified against Bloomberg / FactSet before any trading decision. Net cash position and diluted share count are estimates — verify against the latest 10-Q. Model assumptions are scenario-based; actual results may differ materially.
+      </div>
+      <div class="footer-sources">
+        Sources: <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/googexhibit991q42025.htm" target="_blank" rel="noopener">Alphabet Q4 2025 Release (SEC)</a> · <a href="https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2025q4-alphabet-earnings-slides.pdf" target="_blank" rel="noopener">Q4 2025 Investor Slides</a> · <a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/" target="_blank" rel="noopener">Pichai CEO Blog</a> · <a href="https://www.cnbc.com/2026/02/04/alphabet-resets-the-bar-for-ai-infrastructure-spending.html" target="_blank" rel="noopener">CNBC: Capex Reset</a> · <a href="https://thenextweb.com/news/google-cloud-next-pichai-agentic-era-scale" target="_blank" rel="noopener">$240B Backlog Coverage</a> · <a href="https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/" target="_blank" rel="noopener">Waymo $16B Raise</a> · <a href="https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google" target="_blank" rel="noopener">DOJ Remedies Ruling</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
